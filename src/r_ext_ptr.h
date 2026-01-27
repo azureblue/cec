@@ -10,7 +10,7 @@ namespace cec {
         class r_ext_ptr {
         public:
             r_ext_ptr() {
-                r_ptr = PROTECT(R_MakeExternalPtr(nullptr, NULL, NULL));
+                r_ptr = PROTECT(R_MakeExternalPtr(nullptr, R_NilValue, R_NilValue));
                 R_RegisterCFinalizerEx(r_ptr, r_ext_ptr::finalize, TRUE);
             }
 
