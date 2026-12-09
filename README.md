@@ -1,6 +1,13 @@
 CEC
 ===
 
+> **This repository is the original home of CEC and is no longer updated.**
+> CEC was created and developed here by Konrad Kamieniecki from 2014 to 2021 (versions up to 0.10.3).
+> Since 2022 the package has been maintained by Simon Garnier at
+> **[swarm-lab/cec](https://github.com/swarm-lab/cec)**, and the current version is
+> [on CRAN](https://CRAN.R-project.org/package=CEC).
+> Please report issues and send pull requests there.
+
 The R Package CEC performs clustering based on the cross–entropy clustering (CEC) method, 
 which has been recently developed with the use of information theory. 
 The main advantage of CEC is that it combines the speed and simplicity of k-means with the ability 
